@@ -1,70 +1,33 @@
-# Getting Started with Create React App
+# Vibe Studio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto conceitual de portfólio de Michaela Galbiati sobre estratégia, design e experiência digital. A versão amplia a apresentação original em uma experiência de estúdio criativo navegável, com identidade editorial própria, composições geométricas originais e laboratório de briefing. Não é uma agência em operação nem representa clientes, campanhas reais, resultados comerciais ou promessas de eficácia.
 
-## Available Scripts
+## Páginas e jornadas
 
-In the project directory, you can run:
+- `#/` — apresentação.
+- `#/servicos` — oito disciplinas originais, filtráveis por estratégia, design e digital, com páginas detalhadas (ex.: `#/servicos/branding`).
+- `#/projetos` — dez estudos autorais derivados dos temas do projeto original, com filtro e busca. Cada um tem página própria de desafio, abordagem, entregáveis propostos e limites (ex.: `#/projetos/fragmentos`).
+- `#/processo` — cinco etapas da metodologia original reinterpretadas como fluxo demonstrativo.
+- `#/briefing` — objetivo, fase, disciplinas e abrangência geram entregáveis, perguntas e pontos ilustrativos de complexidade. Permite ajustar seleções, aplicar recomendação por objetivo e baixar rascunho TXT no navegador; pontos não são horas, preço nem prazo. Rotas de serviços podem pré-selecionar uma disciplina.
+- `#/sobre` — autoria, contexto e limites.
 
-### `npm start`
+O roteamento por hash permite acesso direto em hospedagem estática. O briefing é calculado localmente, sem cadastro, envio, pagamento, contratação, armazenamento permanente ou solicitação de dados pessoais. Não há mídia externa, efeitos sonoros, fontes remotas ou reprodução de obras pré-existentes. Imagens e componentes históricos permanecem no Git, mas não são carregados nesta experiência.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Rodar e testar
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+React/CRA com dependências existentes.
 
-### `npm test`
+```sh
+npm ci
+npm start
+CI=true npm test -- --watchAll=false --runInBand
+npm run build
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+A publicação usa `build/`.
 
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- `src/App.js`: conteúdo, navegação, composições, briefing e geração de TXT.
+- `src/App.css`: design responsivo, paleta de violeta, rosa e papel natural, acessibilidade por teclado.
+- `src/index.js`: ponto de entrada.
+- `src/App.test.js`: testes do briefing e interação.
+- `public/index.html`: metadados.
